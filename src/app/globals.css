@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Dimensi Lembar Kertas di Layar */
+.doc-sheet {
+  box-sizing: border-box;
+  padding: 12mm 18mm 12mm 20mm;
+}
+
+.doc-sheet-a4 {
+  width: 210mm;
+  min-height: 297mm;
+}
+
+.doc-sheet-f4 {
+  width: 215mm;
+  min-height: 330mm;
+}
+
+.doc-sheet-amplop {
+  width: 220mm;
+  min-height: 110mm;
+  padding: 9mm 14mm;
+}
+
+.doc-report-sheet {
+  box-sizing: border-box;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 14mm 16mm;
+}
+
+/* Aturan Cetak PDF & Printer Fisik */
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    height: auto !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-reset-scale {
+    transform: none !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .doc-sheet {
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    break-after: page;
+    page-break-after: always;
+    overflow: hidden;
+  }
+
+  .doc-sheet-a4 {
+    width: 210mm !important;
+    height: 296.5mm !important;
+    min-height: 0 !important;
+  }
+
+  .doc-sheet-f4 {
+    width: 215mm !important;
+    height: 329.5mm !important;
+    min-height: 0 !important;
+  }
+
+  .doc-sheet-amplop {
+    width: 220mm !important;
+    height: 109.5mm !important;
+    min-height: 0 !important;
+  }
+
+  .doc-sheet:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .doc-report-sheet {
+    width: 100% !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 12mm 15mm !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: visible !important;
+  }
+
+  .doc-report-sheet thead {
+    display: table-header-group;
+  }
+
+  .doc-report-sheet tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
