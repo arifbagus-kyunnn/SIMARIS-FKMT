@@ -17,7 +17,7 @@ export type PaperSize = "A4" | "F4" | "AMPLOP";
 
 export type LocationVariant = "ayahanda_desa" | "warga_dan_persetujuan" | "tuan_tanah" | "semua_paket";
 
-export type AttendanceMode = "umum" | "per_materi";
+export type AttendanceMode = "daftar" | "umum" | "per_materi";
 
 export type IncomingCategory =
   | "Undangan"

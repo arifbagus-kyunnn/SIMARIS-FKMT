@@ -707,7 +707,9 @@ export function DocumentPreview({ org, form, recipients }: DocumentPreviewProps)
           </table>
         ) : (
           <>
-            <h2 className="text-center text-[12.5pt] font-bold underline">ABSENSI PESERTA</h2>
+            <h2 className="text-center text-[12.5pt] font-bold underline">
+              {form.attendanceMode === "daftar" ? "DAFTAR HADIR" : "ABSENSI PESERTA"}
+            </h2>
             <p className="mb-2 mt-1 text-right text-[11pt]">
               Tanggal : {form.attendanceDateLabel}
             </p>

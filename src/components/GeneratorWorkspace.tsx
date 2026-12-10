@@ -952,6 +952,7 @@ export function GeneratorWorkspace({
                       }
                       className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm"
                     >
+                      <option value="daftar">Daftar Hadir</option>
                       <option value="umum">Absensi Umum</option>
                       <option value="per_materi">Absensi Per Materi</option>
                     </select>

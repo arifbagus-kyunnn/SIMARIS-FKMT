@@ -1093,6 +1093,9 @@ export async function exportDocumentToDocx(
       ),
     ];
 
+    const titleText =
+      form.attendanceMode === "daftar" ? "DAFTAR HADIR" : "ABSENSI PESERTA";
+
     const metaBlocks: Paragraph[] =
       form.attendanceMode === "per_materi"
         ? [
@@ -1101,7 +1104,7 @@ export async function exportDocumentToDocx(
             p(`Tanggal  : ${form.attendanceDateLabel || ""}`, { spaceAfter: 120 }),
           ]
         : [
-            p("ABSENSI PESERTA", { bold: true, underline: true, align: AlignmentType.CENTER, spaceAfter: 80 }),
+            p(titleText, { bold: true, underline: true, align: AlignmentType.CENTER, spaceAfter: 80 }),
             p(`Tanggal : ${form.attendanceDateLabel || ""}`, { align: AlignmentType.RIGHT, spaceAfter: 100 }),
           ];
 
